@@ -1,0 +1,56 @@
+Objetivo General
+Desarrollar un sistema modular basado en componentes reutilizables que implemente la arquitectura MVC, permitiendo la integración eficiente de funcionalidades independientes mediante clases o librerías, con una interfaz gráfica que facilite la interacción del usuario.
+
+Objetivos Específicos
+Diseñar y construir componentes funcionales independientes que representen diferentes módulos del sistema, garantizando su reutilización y fácil mantenimiento.
+
+Implementar el patrón de arquitectura MVC para separar la lógica de negocio, la presentación y el control, asegurando un diseño limpio y escalable.
+
+Crear una interfaz gráfica interactiva y amigable que permita al usuario acceder y manipular las funcionalidades del sistema de manera intuitiva.
+
+
+
+Descripción:
+
+El objetivo de este proyecto es que los estudiantes diseñen y desarrollen un sistema modular basado en componentes reutilizables. Cada componente será una unidad funcional independiente (por ejemplo, una clase o librería) que podrá ser invocada e integrada dentro del sistema principal.
+
+El sistema debe implementarse bajo el patrón de arquitectura MVC (Modelo-Vista-Controlador), garantizando una separación clara entre la lógica de negocio, la interfaz de usuario y el control de flujo.
+
+Requisitos:
+
+Crear al menos tres componentes funcionales que representen diferentes módulos o funcionalidades del sistema.
+
+Cada componente debe implementarse como una clase o conjunto de clases que puedan ser reutilizadas o invocadas desde el controlador principal.
+
+Implementar una interfaz gráfica (puede ser sencilla) que permita al usuario interactuar con el sistema.
+
+Definir claramente el modelo de datos, la lógica de negocio (controlador) y la presentación (vista) siguiendo el patrón MVC.
+
+Documentar el diseño de cada componente, explicando su función y cómo se integra al sistema completo.
+
+Ejemplos de sistemas que se pueden desarrollar:
+
+Sistema administrador de reservas para un hotel.
+
+Sistema de gestión de inventario para una ferretería.
+
+Sistema para administración y control de vehículos en un taller mecánico.
+
+Cualquier otro sistema modular que permita la división en componentes reutilizables.
+
+Requerimientos del Proyecto
+1. Concepto de Componente
+Definir el concepto de componente en el contexto del desarrollo de software.
+Analizar la evolución de los componentes y su importancia en la construcción de sistemas modulares y mantenibles.
+2. Diseño de Componentes
+Aplicar principios y técnicas para la construcción de componentes reutilizables y robustos.
+Explorar enfoques de diseño orientados a objetos y estructurados, considerando la publicación de interfaces y la granularidad de los componentes.
+3. Desarrollo de Software Basado en Componentes
+Analizar el ciclo completo de desarrollo, desde la captura de requerimientos hasta la integración y pruebas del sistema.
+Utilizar diagramas de componentes y distribución para visualizar la arquitectura del sistema y la interacción entre sus elementos.
+4. Plataformas de Componentes
+Explorar estándares de comunicación y protocolos de computación distribuida en el contexto de las plataformas de componentes.
+Investigar distintas plataformas de desarrollo de componentes y sus características.
+5. Modelos de Componentes
+Examinar tecnologías y modelos para la implementación de componentes, considerando su composición y atributos.
+Desarrollar componentes prácticos, poniendo énfasis en la reutilización y la interoperabilidad dentro del sistema.
